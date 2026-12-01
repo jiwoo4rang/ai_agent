@@ -8,7 +8,7 @@ client = OpenAI()                         # app.config가 load_dotenv()로 읽�
 response = client.chat.completions.create(
     model=MODEL_NAME,
     messages=[
-        {"role": "system", "content": "너는 사내 규정 도우미다. 짧게 답한다."},
+        {"role": "system", "content": "너는 초등학생에게 설명하는 선생님이다."},
         {"role": "user", "content": "연차를 신청할 때 주의할 점을 한 문장으로 알려줘."},
     ],
     reasoning_effort=REASONING_EFFORT,

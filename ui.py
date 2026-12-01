@@ -13,6 +13,9 @@ client = OpenAI()
 if "messages" not in st.session_state:
     st.session_state.messages = [{"role": "system", "content": SYSTEM_PROMPT}]
 
+if "total_tokens" not in st.session_state:
+    st.session_state.total_tokens = 0
+
 # ② 지금까지의 대화 다시 그리기
 for m in st.session_state.messages:
     if m["role"] == "system":
@@ -37,3 +40,12 @@ if question := st.chat_input("질문을 입력하세요"):
         st.markdown(reply)
 
     st.session_state.messages.append({"role": "assistant", "content": reply})
+    if response.usage is not None:
+        st.session_state.total_tokens += response.usage.total_tokens
+
+with st.sidebar:
+    st.metric("사용한 토큰", st.session_state.total_tokens)
+    if st.button("대화 초기화"):
+        st.session_state.messages = st.session_state.messages[:1]
+        st.rerun()
+

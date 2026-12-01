@@ -19,12 +19,15 @@ while True:
         continue
 
     response = client.chat.completions.create(
-        model=MODEL_NAME,
-        messages=conv.messages,
-        reasoning_effort=REASONING_EFFORT,
-    )
-    reply = response.choices[0].message.content or "(빈 답변)"
-    
+    model=MODEL_NAME,
+    messages=conv.messages,
+    reasoning_effort=REASONING_EFFORT,
+    max_completion_tokens=20,
+)
+choice = response.choices[0]
+reply = choice.message.content or "(빈 답변)"
+if choice.finish_reason == "length":
+    reply += " (답변이 잘렸습니다)"
 
     conv.add("assistant", reply)
     print(f"🤖 {reply}")
