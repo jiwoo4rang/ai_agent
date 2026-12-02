@@ -12,22 +12,22 @@ while True:
     user_input = input("👤 ")
     if user_input.strip() == "종료":
         break
-    try:set
+    try:
         conv.add("user", user_input)
     except ConversationError as e:
         print(f"🤖 {e}")
         continue
 
     response = client.chat.completions.create(
-    model=MODEL_NAME,
-    messages=conv.messages,
-    reasoning_effort=REASONING_EFFORT,
-    max_completion_tokens=20,
-)
-choice = response.choices[0]
-reply = choice.message.content or "(빈 답변)"
-if choice.finish_reason == "length":
-    reply += " (답변이 잘렸습니다)"
+        model=MODEL_NAME,
+        messages=conv.messages,
+        reasoning_effort=REASONING_EFFORT,
+        max_completion_tokens=20,
+    )
+    choice = response.choices[0]
+    reply = choice.message.content or "(빈 답변)"
+    if choice.finish_reason == "length":
+        reply += " (답변이 잘렸습니다)"
 
     conv.add("assistant", reply)
     print(f"🤖 {reply}")

@@ -2,10 +2,13 @@
 import os
 
 from dotenv import load_dotenv
+from app.prompts import load_prompt
+
 
 load_dotenv()
 
 MODEL_NAME = os.getenv("MODEL_NAME", "gpt-6-luna")   #getenv()로 읽어온 환경변수 값이 없으면 기본값 "gpt-6-luna"를 사용
 REASONING_EFFORT = os.getenv("REASONING_EFFORT", "none")
 MAX_TOKENS = int(os.getenv("MAX_TOKENS", "500"))
-SYSTEM_PROMPT = "너는 에이랩 주식회사의 사내 규정 도우미다. 모르는 내용은 모른다고 답한다."
+SYSTEM_PROMPT = load_prompt("system", company="에이랩 주식회사")
+
