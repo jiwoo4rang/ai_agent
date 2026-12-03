@@ -6,7 +6,7 @@ import streamlit as st
 
 API_URL = "http://127.0.0.1:8000"
 
-st.set_page_config(page_title="사내 규정 도우미", page_icon="💬")
+st.set_page_config(page_title="사내 규정 도우미", page_icon="💬")  # 페이지 제목과 아이콘 설정
 st.title("💬 사내 규정 도우미")
 
 # ① 브라우저 탭마다 고유한 세션 ID
@@ -45,6 +45,12 @@ if question := st.chat_input("질문을 입력하세요"):
                 timeout=120,
             )
         if r.status_code == 200:
-            st.markdown(r.json()["reply"])
+            data = r.json()
+            st.markdown(data["reply"])
+            if data["found_in_rules"]:
+                badge = "📘 근거: " + ", ".join(data["sources"])
+            else:
+                badge = "❔ 규정에서 찾지 못함"
+            st.caption(f"분류: {data['category']} · {badge}")
         else:
             st.error(f"오류({r.status_code}): {r.json().get('detail')}")

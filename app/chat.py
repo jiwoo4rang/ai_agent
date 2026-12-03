@@ -3,9 +3,10 @@ import logging
 
 from fastapi import APIRouter, HTTPException, Path, status
 
-from app.config import SYSTEM_PROMPT
+from app.config import HISTORY_TOKEN_BUDGET, SYSTEM_PROMPT
+from app.history import count_messages, trim_by_tokens
 from app.conversation import Conversation, ConversationError
-from app.llm import LLMError, generate_reply
+from app.llm import LLMError, generate_answer
 from app.models import SESSION_ID_PATTERN, ChatRequest, ChatResponse, Message
 
 logger = logging.getLogger(__name__)
@@ -29,16 +30,28 @@ async def chat(req: ChatRequest):
     except ConversationError as e:
         raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(e))
 
+    to_send = trim_by_tokens(conv.messages, HISTORY_TOKEN_BUDGET)
+    logger.info(
+        "[%s] 보낼 메시지 %d/%d개, 약 %d토큰",
+        req.session_id, len(to_send), len(conv.messages), count_messages(to_send),
+    )
     try:
-        reply = await generate_reply(conv.messages)
+        result, _ = await generate_answer(to_send)  # _는 토큰 사용량. 여기서는 쓰지 않음
     except LLMError as e:
         logger.exception("[%s] LLM 호출 실패", req.session_id)
         raise HTTPException(status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail=str(e))
 
-    conv.add("assistant", reply)
+    conv.add("assistant", result.answer)
     conv.save()
     logger.info("[%s] 응답 완료 (누적 질문 %d개)", req.session_id, conv.user_turns)
-    return ChatResponse(session_id=req.session_id, reply=reply, turns=conv.user_turns) # user_turns: 사용자 발화 횟수, turns: 대화 턴 수
+    return ChatResponse(
+        session_id=req.session_id,
+        reply=result.answer,
+        turns=conv.user_turns,
+        category=result.category,
+        found_in_rules=result.found_in_rules,
+        sources=result.sources,
+    )
 
 
 @router.get("/{session_id}/history", response_model=list[Message])

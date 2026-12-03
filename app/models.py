@@ -43,6 +43,9 @@ class ChatResponse(BaseModel):
     session_id: str
     reply: str
     turns: int
+    category: str = "기타"
+    found_in_rules: bool = False
+    sources: list[str] = []
 
 
 class ConversationData(BaseModel):

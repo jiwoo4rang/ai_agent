@@ -11,4 +11,4 @@ MODEL_NAME = os.getenv("MODEL_NAME", "gpt-6-luna")   #getenv()로 읽어온 환�
 REASONING_EFFORT = os.getenv("REASONING_EFFORT", "none")
 MAX_TOKENS = int(os.getenv("MAX_TOKENS", "500"))
 SYSTEM_PROMPT = load_prompt("system", company="에이랩 주식회사")
-
+HISTORY_TOKEN_BUDGET = int(os.getenv("HISTORY_TOKEN_BUDGET", "3000"))
