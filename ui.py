@@ -53,4 +53,9 @@ if question := st.chat_input("질문을 입력하세요"):
                 badge = "❔ 규정에서 찾지 못함"
             st.caption(f"분류: {data['category']} · {badge}")
         else:
-            st.error(f"오류({r.status_code}): {r.json().get('detail')}")
+            try:
+                error_data = r.json()
+            except requests.exceptions.JSONDecodeError:
+                error_data = {}
+            detail = error_data.get("detail") if isinstance(error_data, dict) else None
+            st.error(f"오류({r.status_code}): {detail or 'FastAPI 서버 로그를 확인하세요.'}")

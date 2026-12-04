@@ -17,7 +17,8 @@ logging.basicConfig(
     ],
 )
 
-app = FastAPI(title="사내 규정 도우미 API", version="0.1.0")
+# app/main.py (변경 부분)
+app = FastAPI(title="사내 규정 도우미 API", version="0.2.0")
 app.include_router(chat.router)
 app.include_router(memos.router)
 

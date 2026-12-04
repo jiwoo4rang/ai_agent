@@ -4,13 +4,22 @@ import logging
 from fastapi import APIRouter, HTTPException, Path, status
 
 from app.config import HISTORY_TOKEN_BUDGET, SYSTEM_PROMPT
-from app.history import count_messages, trim_by_tokens
 from app.conversation import Conversation, ConversationError
+from app.guards import check_answer, leaks_prompt, looks_like_injection
+from app.history import count_messages, trim_by_tokens
 from app.llm import LLMError, generate_answer
 from app.models import SESSION_ID_PATTERN, ChatRequest, ChatResponse, Message
+from app.schemas import ChatAnswer
 
 logger = logging.getLogger(__name__)
 router = APIRouter(prefix="/chat", tags=["chat"])
+
+BLOCKED_ANSWER = ChatAnswer(
+    answer="죄송하지만 그 요청은 도와드릴 수 없습니다. 사내 규정에 대해 질문해 주세요.",
+    category="기타",
+    found_in_rules=False,
+    sources=[],
+)
 
 
 def open_conversation(session_id: str) -> Conversation:
@@ -23,6 +32,8 @@ def open_conversation(session_id: str) -> Conversation:
 @router.post("", response_model=ChatResponse)
 async def chat(req: ChatRequest):
     logger.info("[%s] 질문 수신 (%d자)", req.session_id, len(req.message))
+    if looks_like_injection(req.message):
+        logger.warning("[%s] 프롬프트 인젝션 의심 입력", req.session_id)
     conv = open_conversation(req.session_id)
 
     try:
@@ -36,14 +47,21 @@ async def chat(req: ChatRequest):
         req.session_id, len(to_send), len(conv.messages), count_messages(to_send),
     )
     try:
-        result, _ = await generate_answer(to_send)  # _는 토큰 사용량. 여기서는 쓰지 않음
+        result, _ = await generate_answer(to_send)  # 사용량(두 번째 값)은 6장 평가에서 쓴다
     except LLMError as e:
         logger.exception("[%s] LLM 호출 실패", req.session_id)
         raise HTTPException(status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail=str(e))
 
+    if leaks_prompt(result.answer, SYSTEM_PROMPT):
+        logger.warning("[%s] 시스템 프롬프트 유출 차단", req.session_id)
+        result = BLOCKED_ANSWER
+    problems = check_answer(result)
+    if problems:
+        logger.warning("[%s] 답변 점검 경고: %s", req.session_id, problems)
+
     conv.add("assistant", result.answer)
     conv.save()
-    logger.info("[%s] 응답 완료 (누적 질문 %d개)", req.session_id, conv.user_turns)
+    logger.info("[%s] 응답 완료 (누적 질문 %d개, 분류 %s)", req.session_id, conv.user_turns, result.category)
     return ChatResponse(
         session_id=req.session_id,
         reply=result.answer,
