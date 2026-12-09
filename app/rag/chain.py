@@ -27,8 +27,10 @@ def build_rag_chain(k: int = TOP_K):
     결과 딕셔너리에 question, docs(검색된 조항), messages, answer(ChatAnswer, 사용량)가 모두 남는다.
     """
     retriever = get_vectorstore().as_retriever(search_kwargs={"k": k})
+    # 확장 — app/rag/chain.py의 build_rag_chain() return 부분
     return (
         RunnablePassthrough.assign(docs=itemgetter("question") | retriever)
         | RunnablePassthrough.assign(messages=RunnableLambda(build_messages))
         | RunnablePassthrough.assign(answer=itemgetter("messages") | RunnableLambda(generate_answer))
+        | RunnablePassthrough.assign(articles=lambda x: [d.metadata["article"] for d in x["docs"]])
     )

@@ -1,12 +1,12 @@
 import logging
 from pathlib import Path
 
-from langchain_chroma import Chroma
-from langchain_openai import OpenAIEmbeddings
+from langchain_chroma import Chroma      # 서랍(벡터 DB) 클래스
+from langchain_openai import OpenAIEmbeddings       # 글 → 숫자로 바꾸는 번역기 클래스
 
-from app.config import EMBEDDING_MODEL, RULES_PATH, VECTORDB_DIR
-from app.rag.loader import load_document
-from app.rag.splitter import split_by_article
+from app.config import EMBEDDING_MODEL, RULES_PATH, VECTORDB_DIR    # 설정 메모판
+from app.rag.loader import load_document        # 읽는 사람
+from app.rag.splitter import split_by_article   # 가위질하는 사람
 
 logger = logging.getLogger(__name__)
 COLLECTION = "alab_rules"
