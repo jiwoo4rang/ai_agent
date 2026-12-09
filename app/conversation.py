@@ -44,9 +44,9 @@ class Conversation:
         save_conversation(self.session_id, self.messages)
 
     @classmethod        # 객체 생성없이 사용할 수 있음
-    def load(cls, session_id: str) -> "Conversation":
-        conv = cls(session_id)
-        conv.messages = load_conversation(session_id)
+    def load(cls, session_id: str) -> "Conversation": # cls는 클래스 자체를 나타내며, 이 메서드가 호출될 때 어떤 클래스에서 호출되었는지를 나타냄
+        conv = cls(session_id)  # Conversation 객체를 생성하고, session_id를 전달하여 초기화
+        conv.messages = load_conversation(session_id) # load_conversation 함수를 호출하여 해당 session_id에 대한 메시지 목록을 불러와서 conv.messages에 할당
         return conv
 
     def __len__(self) -> int:       

@@ -25,7 +25,7 @@ MINUTES = """[주간 회의] 참석: 김민수, 이지은, 박서준
 - 박서준: 로그에 개인정보가 남는지 점검. 기한은 정하지 않음
 - 데모 장소는 아직 미정, 누가 잡을지도 안 정함"""
 
-r = client.responses.parse(
+r = client.responses.parse( # create() 대신 parse()를 쓰면, output_text를 JSON으로 변환하는 과정이 자동으로 수행된다.
     model=MODEL_NAME,
     instructions="회의록에서 정보를 뽑는다. 회의록에 없는 내용은 만들지 않는다.",
     input=MINUTES,

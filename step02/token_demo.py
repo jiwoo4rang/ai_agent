@@ -16,19 +16,3 @@ for text in samples:
 
 print(enc.encode("연차"))
 print([enc.decode([t]) for t in enc.encode("전자결재")])
-
-questions = [
-    ("이 코드는 왜 오류가 나나요?", "Why does this code throw an error?"),
-    ("이 이메일을 더 정중하게 고쳐 주세요.", "Could you make this email more polite?"),
-    ("이번 주말에 서울에서 뭐 하면 좋을까요?", "What should I do in Seoul this weekend?"),
-]
-
-print("\n한국어·영어 질문 토큰 수 비교 (한국어 ÷ 영어)")
-for korean, english in questions:
-    korean_tokens = len(enc.encode(korean))
-    english_tokens = len(enc.encode(english))
-    ratio = korean_tokens / english_tokens
-
-    print(f"\n한국어 ({korean_tokens}토큰) | {korean}")
-    print(f"영어   ({english_tokens}토큰) | {english}")
-    print(f"한국어는 영어의 {ratio:.2f}배")
