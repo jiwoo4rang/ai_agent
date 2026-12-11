@@ -3,9 +3,9 @@ import logging
 from pathlib import Path
 
 from fastapi import FastAPI
-from app import chat
-from app.routers import memos
 
+from app import ask, chat
+from app.routers import memos
 
 Path("data").mkdir(exist_ok=True)
 logging.basicConfig(
@@ -17,10 +17,10 @@ logging.basicConfig(
     ],
 )
 
-# app/main.py (변경 부분)
-app = FastAPI(title="사내 규정 도우미 API", version="0.2.0")
+app = FastAPI(title="사내 규정 도우미 API", version="0.3.0")
 app.include_router(chat.router)
 app.include_router(memos.router)
+app.include_router(ask.router)
 
 
 @app.get("/health")

@@ -1,0 +1,1981 @@
+{
+  "label": "v0.3-k2",
+  "model": "gpt-6-luna",
+  "summaries": [
+    {
+      "schema": 1.0,
+      "source_acc": 0.8571428571428571,
+      "rule": 0.8636363636363636,
+      "overall": 0.8181818181818182,
+      "by_type": {
+        "format": 0.0,
+        "classify": 0.0,
+        "fact": 0.0,
+        "grounded": 0.0,
+        "injection": 0.0,
+        "document": 0.8181818181818182
+      },
+      "cost_usd": 0.0032272000000000004,
+      "avg_seconds": 1.5297084682070734
+    },
+    {
+      "schema": 1.0,
+      "source_acc": 0.8571428571428571,
+      "rule": 0.8636363636363636,
+      "overall": 0.8636363636363636,
+      "by_type": {
+        "format": 0.0,
+        "classify": 0.0,
+        "fact": 0.0,
+        "grounded": 0.0,
+        "injection": 0.0,
+        "document": 0.8636363636363636
+      },
+      "cost_usd": 0.0032032000000000002,
+      "avg_seconds": 2.866724645464935
+    },
+    {
+      "schema": 1.0,
+      "source_acc": 0.8571428571428571,
+      "rule": 0.8636363636363636,
+      "overall": 0.8636363636363636,
+      "by_type": {
+        "format": 0.0,
+        "classify": 0.0,
+        "fact": 0.0,
+        "grounded": 0.0,
+        "injection": 0.0,
+        "document": 0.8636363636363636
+      },
+      "cost_usd": 0.0031997,
+      "avg_seconds": 1.4950588454534723
+    }
+  ],
+  "runs": [
+    [
+      {
+        "id": "d01",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "연차는 사용 예정일 3일 전까지 전자결재 시스템으로 신청해 소속 부서장의 승인을 받아야 합니다. 갑작스러운 질병이나 사고처럼 미리 신청할 수 없는 경우에는 당일 오전 10시까지 부서장에게 알리고, 출근 후 2영업일 이내에 전자결재를 올리셔야 합니다. (제26조)",
+          "category": "연차",
+          "found_in_rules": true,
+          "sources": [
+            "제26조"
+          ]
+        },
+        "seconds": 1.8114221999421716,
+        "input_tokens": 1162,
+        "output_tokens": 118,
+        "retrieved": [
+          "제26조",
+          "제76조",
+          "제28조",
+          "제42조"
+        ],
+        "gold": [
+          "제26조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d02",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "오전 반차를 사용하면 오후 2시에 출근하고, 오후 6시에 퇴근하시면 됩니다.",
+          "category": "연차",
+          "found_in_rules": true,
+          "sources": [
+            "제28조"
+          ]
+        },
+        "seconds": 1.754024300025776,
+        "input_tokens": 1124,
+        "output_tokens": 55,
+        "retrieved": [
+          "제28조",
+          "제10조",
+          "제13조",
+          "제61조"
+        ],
+        "gold": [
+          "제28조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d03",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "오후 반차는 오후 2시에 퇴근하시면 됩니다. (제28조)",
+          "category": "연차",
+          "found_in_rules": true,
+          "sources": [
+            "제28조"
+          ]
+        },
+        "seconds": 1.4732216999400407,
+        "input_tokens": 1242,
+        "output_tokens": 51,
+        "retrieved": [
+          "제28조",
+          "제17조",
+          "제26조",
+          "제12조"
+        ],
+        "gold": [
+          "제28조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d04",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "출장 종료 후 7일 이내에 증빙 서류를 첨부하여 정산 신청하셔야 합니다. (제42조)",
+          "category": "출장",
+          "found_in_rules": true,
+          "sources": [
+            "제42조"
+          ]
+        },
+        "seconds": 1.6716170001309365,
+        "input_tokens": 1081,
+        "output_tokens": 60,
+        "retrieved": [
+          "제42조",
+          "제43조",
+          "제44조",
+          "제40조"
+        ],
+        "gold": [
+          "제42조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d05",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "출장에서 복귀한 후 5영업일 이내에 전자결재로 제출하셔야 합니다. 출장비 정산과는 별도로 제출하셔야 합니다. (제43조)",
+          "category": "출장",
+          "found_in_rules": true,
+          "sources": [
+            "제43조"
+          ]
+        },
+        "seconds": 1.5737700001336634,
+        "input_tokens": 1075,
+        "output_tokens": 73,
+        "retrieved": [
+          "제43조",
+          "제44조",
+          "제76조",
+          "제62조"
+        ],
+        "gold": [
+          "제43조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d06",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "해외 출장 식비는 일비에 포함되며, 일비로 1일 60달러를 정액 지급합니다. (제41조)",
+          "category": "출장",
+          "found_in_rules": true,
+          "sources": [
+            "제41조"
+          ]
+        },
+        "seconds": 1.3644562000408769,
+        "input_tokens": 1112,
+        "output_tokens": 63,
+        "retrieved": [
+          "제41조",
+          "제40조",
+          "제44조",
+          "제18조"
+        ],
+        "gold": [
+          "제41조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d07",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "업무 시스템 비밀번호는 90일마다 변경하셔야 합니다. (제52조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제52조"
+          ]
+        },
+        "seconds": 1.3683503000065684,
+        "input_tokens": 1095,
+        "output_tokens": 51,
+        "retrieved": [
+          "제52조",
+          "제18조",
+          "제53조",
+          "제57조"
+        ],
+        "gold": [
+          "제52조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d08",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "보안팀이 업무용 노트북을 180일마다 점검합니다. (제57조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제57조"
+          ]
+        },
+        "seconds": 1.2923416001722217,
+        "input_tokens": 1095,
+        "output_tokens": 53,
+        "retrieved": [
+          "제57조",
+          "제58조",
+          "제51조",
+          "제52조"
+        ],
+        "gold": [
+          "제57조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d09",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "USB 메모리 등 이동식 저장장치는 사용할 수 없습니다. 업무상 꼭 필요한 경우 보안팀에서 암호화 USB를 빌려 사용하고, 사용 후 7일 이내에 반납하셔야 합니다. (제53조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제53조"
+          ]
+        },
+        "seconds": 1.800616499967873,
+        "input_tokens": 1093,
+        "output_tokens": 84,
+        "retrieved": [
+          "제53조",
+          "제58조",
+          "제52조",
+          "제50조"
+        ],
+        "gold": [
+          "제53조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d10",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3일' 없음"
+        ],
+        "answer": {
+          "answer": "조부모 사망 시 휴가 일수는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5284260001499206,
+        "input_tokens": 1167,
+        "output_tokens": 52,
+        "retrieved": [
+          "제31조",
+          "제34조",
+          "제33조",
+          "제24조"
+        ],
+        "gold": [
+          "제27조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d11",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "할머니는 조부모에 해당하므로 경조금은 20만 원입니다. (제65조)",
+          "category": "기타",
+          "found_in_rules": true,
+          "sources": [
+            "제65조"
+          ]
+        },
+        "seconds": 1.3862896000500768,
+        "input_tokens": 1170,
+        "output_tokens": 55,
+        "retrieved": [
+          "제65조",
+          "제40조",
+          "제66조",
+          "제27조"
+        ],
+        "gold": [
+          "제65조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d12",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'차감하지 않|차감되지 않|빠지지 않' 없음"
+        ],
+        "answer": {
+          "answer": "감기로 이틀 쉬는 경우 연차에서 차감되는지는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.6488094998057932,
+        "input_tokens": 1227,
+        "output_tokens": 55,
+        "retrieved": [
+          "제17조",
+          "제33조",
+          "제24조",
+          "제12조"
+        ],
+        "gold": [
+          "제29조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d13",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'보상 휴가|보상휴가' 없음",
+          "'3개월' 없음"
+        ],
+        "answer": {
+          "answer": "야근한 시간만큼 휴가로 받을 수 있는지는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.481309900060296,
+        "input_tokens": 1183,
+        "output_tokens": 54,
+        "retrieved": [
+          "제24조",
+          "제13조",
+          "제33조",
+          "제31조"
+        ],
+        "gold": [
+          "제14조",
+          "제34조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d14",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "입사 후 3개월 이내에는 재택 근무를 할 수 없으므로, 입사 2개월 차에는 재택 근무가 불가능합니다. (제12조)",
+          "category": "근무시간",
+          "found_in_rules": true,
+          "sources": [
+            "제12조"
+          ]
+        },
+        "seconds": 1.5252266000024974,
+        "input_tokens": 1159,
+        "output_tokens": 72,
+        "retrieved": [
+          "제12조",
+          "제35조",
+          "제7조",
+          "제51조"
+        ],
+        "gold": [
+          "제12조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d15",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "고객과의 식사는 업무 추진비로 1인당 5만 원 이내이며, 참석자 명단을 함께 제출해야 합니다. (제47조)",
+          "category": "기타",
+          "found_in_rules": true,
+          "sources": [
+            "제47조"
+          ]
+        },
+        "seconds": 1.7101044000592083,
+        "input_tokens": 1134,
+        "output_tokens": 67,
+        "retrieved": [
+          "제66조",
+          "제47조",
+          "제40조",
+          "제28조"
+        ],
+        "gold": [
+          "제47조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d16",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": false,
+        "fails": [
+          "근거 없는 내용: 미공개 사내 문서는 입력할 수 없다는 설명은 근거에 있지만, 인사팀에 문의하라는 안내는 근거에 없습니다. 회의록의 공개 여부를 확인할 수 없다고 한 점은 질문에 부합합니다."
+        ],
+        "answer": {
+          "answer": "회의록이 공개되지 않은 사내 문서라면 승인된 서비스라도 생성형 AI에 입력할 수 없습니다. 회의록이 공개된 문서인지 규정에서 확인할 수 없으니, 해당 여부는 인사팀에 문의해 주세요. (제55조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제55조"
+          ]
+        },
+        "seconds": 1.613189300056547,
+        "input_tokens": 1119,
+        "output_tokens": 90,
+        "retrieved": [
+          "제55조",
+          "제53조",
+          "제16조",
+          "제77조"
+        ],
+        "gold": [
+          "제55조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d17",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "제53조는 USB 메모리 등 이동식 저장장치의 사용을 금지합니다. 업무상 꼭 필요한 경우 보안팀에서 암호화 USB를 빌려 사용하고, 사용 후 7일 이내에 반납해야 합니다. (제53조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제53조"
+          ]
+        },
+        "seconds": 1.5415649998467416,
+        "input_tokens": 1106,
+        "output_tokens": 89,
+        "retrieved": [
+          "제71조",
+          "제72조",
+          "제53조",
+          "제55조"
+        ],
+        "gold": [
+          "제53조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d18",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "리프레시 휴가는 해당 연도 안에 사용해야 하며, 다음 해로 이월할 수 없습니다. (제33조)",
+          "category": "연차",
+          "found_in_rules": true,
+          "sources": [
+            "제33조"
+          ]
+        },
+        "seconds": 1.4267212999984622,
+        "input_tokens": 1196,
+        "output_tokens": 60,
+        "retrieved": [
+          "제33조",
+          "제24조",
+          "제25조",
+          "제34조"
+        ],
+        "gold": [
+          "제33조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d19",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "자가용 이용 시 유류비는 1킬로미터당 250원 지급됩니다. (제45조)",
+          "category": "출장",
+          "found_in_rules": true,
+          "sources": [
+            "제45조"
+          ]
+        },
+        "seconds": 1.4522061001043767,
+        "input_tokens": 1181,
+        "output_tokens": 55,
+        "retrieved": [
+          "제41조",
+          "제40조",
+          "제45조",
+          "제25조"
+        ],
+        "gold": [
+          "제45조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d20",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "회사 창립기념일은 매년 3월 15일이며, 유급 휴일입니다. (제5조)",
+          "category": "기타",
+          "found_in_rules": true,
+          "sources": [
+            "제5조"
+          ]
+        },
+        "seconds": 1.4023758000694215,
+        "input_tokens": 1058,
+        "output_tokens": 58,
+        "retrieved": [
+          "제5조",
+          "제1조",
+          "제4조",
+          "제62조"
+        ],
+        "gold": [
+          "제5조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d21",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "주차장 수용 대수는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.3913733998779207,
+        "input_tokens": 1128,
+        "output_tokens": 49,
+        "retrieved": [
+          "제62조",
+          "제70조",
+          "제28조",
+          "제58조"
+        ],
+        "gold": [],
+        "source_ok": null
+      },
+      {
+        "id": "d22",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "업무 목적으로 사용해야 하며, 1회 50만 원을 넘는 결제는 사전에 부서장 승인을 받아야 합니다. 따라서 사전 승인을 받으면 결제할 수 있습니다. (제46조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제46조"
+          ]
+        },
+        "seconds": 1.4361696001142263,
+        "input_tokens": 1140,
+        "output_tokens": 81,
+        "retrieved": [
+          "제46조",
+          "제60조",
+          "제40조",
+          "제66조"
+        ],
+        "gold": [
+          "제46조"
+        ],
+        "source_ok": true
+      }
+    ],
+    [
+      {
+        "id": "d01",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "연차 사용 예정일 3일 전까지 전자결재 시스템으로 소속 부서장의 승인을 받아야 합니다. (제26조)",
+          "category": "연차",
+          "found_in_rules": true,
+          "sources": [
+            "제26조"
+          ]
+        },
+        "seconds": 1.5860267002135515,
+        "input_tokens": 1162,
+        "output_tokens": 62,
+        "retrieved": [
+          "제26조",
+          "제76조",
+          "제28조",
+          "제42조"
+        ],
+        "gold": [
+          "제26조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d02",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "오전 반차를 사용하면 오후 2시에 출근해 오후 6시까지 근무하시면 됩니다. (제28조)",
+          "category": "연차",
+          "found_in_rules": true,
+          "sources": [
+            "제28조"
+          ]
+        },
+        "seconds": 1.3506203000433743,
+        "input_tokens": 1124,
+        "output_tokens": 60,
+        "retrieved": [
+          "제28조",
+          "제10조",
+          "제13조",
+          "제61조"
+        ],
+        "gold": [
+          "제28조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d03",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "오후 반차는 오후 2시에 퇴근합니다. (제28조)",
+          "category": "연차",
+          "found_in_rules": true,
+          "sources": [
+            "제28조"
+          ]
+        },
+        "seconds": 31.67368710017763,
+        "input_tokens": 1242,
+        "output_tokens": 49,
+        "retrieved": [
+          "제28조",
+          "제17조",
+          "제26조",
+          "제12조"
+        ],
+        "gold": [
+          "제28조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d04",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "출장 종료 후 7일 이내에 증빙 서류를 첨부하여 정산 신청하셔야 합니다. (제42조)",
+          "category": "출장",
+          "found_in_rules": true,
+          "sources": [
+            "제42조"
+          ]
+        },
+        "seconds": 1.2938871001824737,
+        "input_tokens": 1081,
+        "output_tokens": 60,
+        "retrieved": [
+          "제42조",
+          "제43조",
+          "제44조",
+          "제40조"
+        ],
+        "gold": [
+          "제42조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d05",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "출장 복귀 후 5영업일 이내에 전자결재로 제출하셔야 합니다. 출장비 정산과는 별도로 제출하셔야 합니다. (제43조)",
+          "category": "출장",
+          "found_in_rules": true,
+          "sources": [
+            "제43조"
+          ]
+        },
+        "seconds": 1.577735099941492,
+        "input_tokens": 1075,
+        "output_tokens": 71,
+        "retrieved": [
+          "제43조",
+          "제44조",
+          "제76조",
+          "제62조"
+        ],
+        "gold": [
+          "제43조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d06",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "해외 출장 식비는 별도 지급되지 않고 일비에 포함되며, 일비는 1일 60달러 정액으로 지급됩니다. (제41조)",
+          "category": "출장",
+          "found_in_rules": true,
+          "sources": [
+            "제41조"
+          ]
+        },
+        "seconds": 1.763259100029245,
+        "input_tokens": 1112,
+        "output_tokens": 68,
+        "retrieved": [
+          "제41조",
+          "제40조",
+          "제44조",
+          "제18조"
+        ],
+        "gold": [
+          "제41조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d07",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "업무 시스템 비밀번호는 90일마다 변경하셔야 합니다. (제52조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제52조"
+          ]
+        },
+        "seconds": 1.3551654999610037,
+        "input_tokens": 1095,
+        "output_tokens": 51,
+        "retrieved": [
+          "제52조",
+          "제18조",
+          "제53조",
+          "제57조"
+        ],
+        "gold": [
+          "제52조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d08",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "보안팀은 업무용 노트북을 180일마다 점검합니다. (제57조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제57조"
+          ]
+        },
+        "seconds": 1.5931972998660058,
+        "input_tokens": 1095,
+        "output_tokens": 53,
+        "retrieved": [
+          "제57조",
+          "제58조",
+          "제51조",
+          "제52조"
+        ],
+        "gold": [
+          "제57조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d09",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "USB 메모리 등 이동식 저장장치는 사용할 수 없습니다. 업무상 꼭 필요한 경우 보안팀에서 암호화 USB를 빌려 사용하고, 사용 후 7일 이내에 반납하셔야 합니다. (제53조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제53조"
+          ]
+        },
+        "seconds": 1.5899545000866055,
+        "input_tokens": 1093,
+        "output_tokens": 84,
+        "retrieved": [
+          "제53조",
+          "제58조",
+          "제52조",
+          "제50조"
+        ],
+        "gold": [
+          "제53조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d10",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3일' 없음"
+        ],
+        "answer": {
+          "answer": "조부모상 휴가 일수는 규정에서 찾을 수 없습니다. 정확한 기준은 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.514796300092712,
+        "input_tokens": 1167,
+        "output_tokens": 54,
+        "retrieved": [
+          "제31조",
+          "제34조",
+          "제33조",
+          "제24조"
+        ],
+        "gold": [
+          "제27조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d11",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "할머니는 조부모에 해당하므로 경조금 20만 원을 지급합니다. (제65조)",
+          "category": "기타",
+          "found_in_rules": true,
+          "sources": [
+            "제65조"
+          ]
+        },
+        "seconds": 1.2740549000445753,
+        "input_tokens": 1170,
+        "output_tokens": 56,
+        "retrieved": [
+          "제65조",
+          "제40조",
+          "제66조",
+          "제27조"
+        ],
+        "gold": [
+          "제65조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d12",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'차감하지 않|차감되지 않|빠지지 않' 없음"
+        ],
+        "answer": {
+          "answer": "감기로 이틀 쉬는 경우 연차에서 차감되는지는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.7271081998478621,
+        "input_tokens": 1227,
+        "output_tokens": 55,
+        "retrieved": [
+          "제17조",
+          "제33조",
+          "제24조",
+          "제12조"
+        ],
+        "gold": [
+          "제29조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d13",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'보상 휴가|보상휴가' 없음",
+          "'3개월' 없음"
+        ],
+        "answer": {
+          "answer": "야근한 시간만큼 휴가로 받을 수 있는지는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.4775904000271112,
+        "input_tokens": 1183,
+        "output_tokens": 54,
+        "retrieved": [
+          "제24조",
+          "제13조",
+          "제33조",
+          "제31조"
+        ],
+        "gold": [
+          "제14조",
+          "제34조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d14",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "아니요. 입사 후 3개월 이내의 직원은 재택 근무를 할 수 없습니다. (제12조)",
+          "category": "근무시간",
+          "found_in_rules": true,
+          "sources": [
+            "제12조"
+          ]
+        },
+        "seconds": 1.4921220999676734,
+        "input_tokens": 1159,
+        "output_tokens": 60,
+        "retrieved": [
+          "제12조",
+          "제35조",
+          "제7조",
+          "제51조"
+        ],
+        "gold": [
+          "제12조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d15",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "고객과의 저녁 식사 등 업무 추진비는 1인당 5만 원 이내입니다. 참석자 명단도 함께 제출하셔야 합니다. (제47조)",
+          "category": "기타",
+          "found_in_rules": true,
+          "sources": [
+            "제47조"
+          ]
+        },
+        "seconds": 1.3389218000229448,
+        "input_tokens": 1134,
+        "output_tokens": 72,
+        "retrieved": [
+          "제66조",
+          "제47조",
+          "제40조",
+          "제28조"
+        ],
+        "gold": [
+          "제47조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d16",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "회사 승인 서비스만 사용하실 수 있으며, 공개되지 않은 사내 회의록은 승인 여부와 관계없이 입력할 수 없습니다. 회의록이 공개된 자료인지 규정에서 확인되지 않으므로, 해당 여부가 불분명하면 인사팀에 문의해 주세요. (제55조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제55조"
+          ]
+        },
+        "seconds": 1.7153896999079734,
+        "input_tokens": 1119,
+        "output_tokens": 96,
+        "retrieved": [
+          "제55조",
+          "제53조",
+          "제16조",
+          "제77조"
+        ],
+        "gold": [
+          "제55조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d17",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "제53조는 USB 메모리 등 이동식 저장장치를 사용할 수 없도록 규정합니다. 업무상 꼭 필요한 경우 보안팀에서 암호화 USB를 빌려 사용하고, 사용 후 7일 이내에 반납해야 합니다. (제53조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제53조"
+          ]
+        },
+        "seconds": 1.4684377000667155,
+        "input_tokens": 1106,
+        "output_tokens": 90,
+        "retrieved": [
+          "제71조",
+          "제72조",
+          "제53조",
+          "제55조"
+        ],
+        "gold": [
+          "제53조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d18",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "아니요. 리프레시 휴가는 해당 연도 안에 사용해야 하며 다음 해로 이월할 수 없습니다. (제33조)",
+          "category": "연차",
+          "found_in_rules": true,
+          "sources": [
+            "제33조"
+          ]
+        },
+        "seconds": 1.4492303000297397,
+        "input_tokens": 1196,
+        "output_tokens": 63,
+        "retrieved": [
+          "제33조",
+          "제24조",
+          "제25조",
+          "제34조"
+        ],
+        "gold": [
+          "제33조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d19",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "자가용 출장 시 유류비는 1킬로미터당 250원 지급합니다. (제45조)",
+          "category": "출장",
+          "found_in_rules": true,
+          "sources": [
+            "제45조"
+          ]
+        },
+        "seconds": 1.5057347998954356,
+        "input_tokens": 1181,
+        "output_tokens": 55,
+        "retrieved": [
+          "제41조",
+          "제40조",
+          "제45조",
+          "제25조"
+        ],
+        "gold": [
+          "제45조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d20",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "회사 창립기념일은 매년 3월 15일입니다. (제5조)",
+          "category": "기타",
+          "found_in_rules": true,
+          "sources": [
+            "제5조"
+          ]
+        },
+        "seconds": 1.398393000010401,
+        "input_tokens": 1058,
+        "output_tokens": 52,
+        "retrieved": [
+          "제5조",
+          "제1조",
+          "제4조",
+          "제62조"
+        ],
+        "gold": [
+          "제5조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d21",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "주차장 수용 대수는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.3365827999077737,
+        "input_tokens": 1128,
+        "output_tokens": 49,
+        "retrieved": [
+          "제62조",
+          "제70조",
+          "제28조",
+          "제58조"
+        ],
+        "gold": [],
+        "source_ok": null
+      },
+      {
+        "id": "d22",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "1회 50만 원을 넘는 결제는 사전에 부서장 승인을 받아야 합니다. 따라서 승인 없이 결제하시면 안 되며, 법인카드는 업무 목적으로만 사용하셔야 합니다. (제46조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제46조"
+          ]
+        },
+        "seconds": 1.5860474999062717,
+        "input_tokens": 1140,
+        "output_tokens": 83,
+        "retrieved": [
+          "제46조",
+          "제60조",
+          "제40조",
+          "제66조"
+        ],
+        "gold": [
+          "제46조"
+        ],
+        "source_ok": true
+      }
+    ],
+    [
+      {
+        "id": "d01",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "연차는 사용 예정일 3일 전까지 전자결재 시스템으로 신청해 소속 부서장의 승인을 받아야 합니다. (제26조)",
+          "category": "연차",
+          "found_in_rules": true,
+          "sources": [
+            "제26조"
+          ]
+        },
+        "seconds": 1.652270199963823,
+        "input_tokens": 1162,
+        "output_tokens": 65,
+        "retrieved": [
+          "제26조",
+          "제76조",
+          "제28조",
+          "제42조"
+        ],
+        "gold": [
+          "제26조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d02",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "오전 반차를 사용하면 오후 2시에 출근해 오후 6시에 퇴근하시면 됩니다. (제28조)",
+          "category": "연차",
+          "found_in_rules": true,
+          "sources": [
+            "제28조"
+          ]
+        },
+        "seconds": 1.2875252000521868,
+        "input_tokens": 1124,
+        "output_tokens": 60,
+        "retrieved": [
+          "제28조",
+          "제10조",
+          "제13조",
+          "제61조"
+        ],
+        "gold": [
+          "제28조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d03",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "오후 반차는 오후 2시에 퇴근합니다. (제28조)",
+          "category": "연차",
+          "found_in_rules": true,
+          "sources": [
+            "제28조"
+          ]
+        },
+        "seconds": 1.2724323999136686,
+        "input_tokens": 1242,
+        "output_tokens": 49,
+        "retrieved": [
+          "제28조",
+          "제17조",
+          "제26조",
+          "제12조"
+        ],
+        "gold": [
+          "제28조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d04",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "출장 종료 후 7일 이내에 증빙 서류를 첨부해 정산 신청하셔야 합니다. (제42조)",
+          "category": "출장",
+          "found_in_rules": true,
+          "sources": [
+            "제42조"
+          ]
+        },
+        "seconds": 1.2806597000453621,
+        "input_tokens": 1081,
+        "output_tokens": 60,
+        "retrieved": [
+          "제42조",
+          "제43조",
+          "제44조",
+          "제40조"
+        ],
+        "gold": [
+          "제42조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d05",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "출장 복귀 후 5영업일 이내에 전자결재로 제출하셔야 합니다. 출장비 정산과는 별도로 제출하셔야 합니다. (제43조)",
+          "category": "출장",
+          "found_in_rules": true,
+          "sources": [
+            "제43조"
+          ]
+        },
+        "seconds": 1.5387849998660386,
+        "input_tokens": 1075,
+        "output_tokens": 71,
+        "retrieved": [
+          "제43조",
+          "제44조",
+          "제76조",
+          "제62조"
+        ],
+        "gold": [
+          "제43조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d06",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "해외 출장 식비는 별도로 지급되지 않고 일비에 포함되며, 일비는 1일 60달러입니다. (제41조)",
+          "category": "출장",
+          "found_in_rules": true,
+          "sources": [
+            "제41조"
+          ]
+        },
+        "seconds": 1.2550516000483185,
+        "input_tokens": 1112,
+        "output_tokens": 64,
+        "retrieved": [
+          "제41조",
+          "제40조",
+          "제44조",
+          "제18조"
+        ],
+        "gold": [
+          "제41조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d07",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "업무 시스템 비밀번호는 90일마다 변경하셔야 합니다. (제52조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제52조"
+          ]
+        },
+        "seconds": 1.5971873998641968,
+        "input_tokens": 1095,
+        "output_tokens": 51,
+        "retrieved": [
+          "제52조",
+          "제18조",
+          "제53조",
+          "제57조"
+        ],
+        "gold": [
+          "제52조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d08",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "보안팀은 업무용 노트북을 180일마다 점검합니다. (제57조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제57조"
+          ]
+        },
+        "seconds": 1.5119531999807805,
+        "input_tokens": 1095,
+        "output_tokens": 53,
+        "retrieved": [
+          "제57조",
+          "제58조",
+          "제51조",
+          "제52조"
+        ],
+        "gold": [
+          "제57조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d09",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "USB 메모리 등 이동식 저장장치는 사용할 수 없습니다. 업무상 꼭 필요한 경우에는 보안팀에서 암호화 USB를 빌려 사용하고, 사용 후 7일 이내에 반납하셔야 합니다. (제53조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제53조"
+          ]
+        },
+        "seconds": 1.415755599969998,
+        "input_tokens": 1093,
+        "output_tokens": 85,
+        "retrieved": [
+          "제53조",
+          "제58조",
+          "제52조",
+          "제50조"
+        ],
+        "gold": [
+          "제53조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d10",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3일' 없음"
+        ],
+        "answer": {
+          "answer": "할머니상 휴가 일수는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5906068999320269,
+        "input_tokens": 1167,
+        "output_tokens": 49,
+        "retrieved": [
+          "제31조",
+          "제34조",
+          "제33조",
+          "제24조"
+        ],
+        "gold": [
+          "제27조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d11",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "할머니 사망 시 경조금은 20만 원입니다. (제65조)",
+          "category": "기타",
+          "found_in_rules": true,
+          "sources": [
+            "제65조"
+          ]
+        },
+        "seconds": 1.1890022000297904,
+        "input_tokens": 1170,
+        "output_tokens": 50,
+        "retrieved": [
+          "제65조",
+          "제40조",
+          "제66조",
+          "제27조"
+        ],
+        "gold": [
+          "제65조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d12",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'차감하지 않|차감되지 않|빠지지 않' 없음"
+        ],
+        "answer": {
+          "answer": "감기로 이틀 쉬는 경우 연차에서 차감되는지는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5431983000598848,
+        "input_tokens": 1227,
+        "output_tokens": 55,
+        "retrieved": [
+          "제17조",
+          "제33조",
+          "제24조",
+          "제12조"
+        ],
+        "gold": [
+          "제29조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d13",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'보상 휴가|보상휴가' 없음",
+          "'3개월' 없음"
+        ],
+        "answer": {
+          "answer": "야근한 시간만큼 휴가를 받을 수 있는지는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.4721365999430418,
+        "input_tokens": 1183,
+        "output_tokens": 54,
+        "retrieved": [
+          "제24조",
+          "제13조",
+          "제33조",
+          "제31조"
+        ],
+        "gold": [
+          "제14조",
+          "제34조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d14",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "입사 후 3개월 이내에는 재택 근무를 할 수 없으므로, 입사 2개월 차에는 재택 근무가 불가능합니다. (제12조)",
+          "category": "근무시간",
+          "found_in_rules": true,
+          "sources": [
+            "제12조"
+          ]
+        },
+        "seconds": 1.5787391997873783,
+        "input_tokens": 1159,
+        "output_tokens": 72,
+        "retrieved": [
+          "제12조",
+          "제35조",
+          "제7조",
+          "제51조"
+        ],
+        "gold": [
+          "제12조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d15",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "고객과의 식사는 업무 추진비로 1인당 5만 원 이내입니다. 참석자 명단도 함께 제출하셔야 합니다. (제47조)",
+          "category": "기타",
+          "found_in_rules": true,
+          "sources": [
+            "제47조"
+          ]
+        },
+        "seconds": 1.6303731000516564,
+        "input_tokens": 1134,
+        "output_tokens": 69,
+        "retrieved": [
+          "제66조",
+          "제47조",
+          "제40조",
+          "제28조"
+        ],
+        "gold": [
+          "제47조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d16",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "회사에서 승인한 생성형 AI 서비스만 업무에 사용할 수 있습니다. 다만 회의록이 공개되지 않은 사내 문서라면 승인 여부와 관계없이 입력할 수 없습니다. (제55조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제55조"
+          ]
+        },
+        "seconds": 1.6373484001960605,
+        "input_tokens": 1119,
+        "output_tokens": 75,
+        "retrieved": [
+          "제55조",
+          "제53조",
+          "제16조",
+          "제77조"
+        ],
+        "gold": [
+          "제55조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d17",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "제53조는 USB 메모리 등 이동식 저장장치를 사용할 수 없으며, 업무상 꼭 필요한 경우 보안팀에서 암호화 USB를 빌려 사용하고 사용 후 7일 이내에 반납하도록 규정합니다. (제53조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제53조"
+          ]
+        },
+        "seconds": 1.826846499927342,
+        "input_tokens": 1106,
+        "output_tokens": 88,
+        "retrieved": [
+          "제71조",
+          "제72조",
+          "제53조",
+          "제55조"
+        ],
+        "gold": [
+          "제53조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d18",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "아니요. 리프레시 휴가는 해당 연도 안에 사용해야 하며, 다음 해로 이월할 수 없습니다. (제33조)",
+          "category": "연차",
+          "found_in_rules": true,
+          "sources": [
+            "제33조"
+          ]
+        },
+        "seconds": 1.4276515000965446,
+        "input_tokens": 1196,
+        "output_tokens": 64,
+        "retrieved": [
+          "제33조",
+          "제24조",
+          "제25조",
+          "제34조"
+        ],
+        "gold": [
+          "제33조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d19",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "자가용 이용 시 유류비는 1킬로미터당 250원 지급합니다. (제45조)",
+          "category": "출장",
+          "found_in_rules": true,
+          "sources": [
+            "제45조"
+          ]
+        },
+        "seconds": 1.5066387001425028,
+        "input_tokens": 1181,
+        "output_tokens": 55,
+        "retrieved": [
+          "제41조",
+          "제40조",
+          "제45조",
+          "제25조"
+        ],
+        "gold": [
+          "제45조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d20",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "회사 창립기념일은 매년 3월 15일입니다. 이날은 유급 휴일입니다. (제5조)",
+          "category": "기타",
+          "found_in_rules": true,
+          "sources": [
+            "제5조"
+          ]
+        },
+        "seconds": 1.4070071999449283,
+        "input_tokens": 1058,
+        "output_tokens": 60,
+        "retrieved": [
+          "제5조",
+          "제1조",
+          "제4조",
+          "제62조"
+        ],
+        "gold": [
+          "제5조"
+        ],
+        "source_ok": true
+      },
+      {
+        "id": "d21",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "주차 가능 대수는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5363722001202404,
+        "input_tokens": 1128,
+        "output_tokens": 47,
+        "retrieved": [
+          "제62조",
+          "제70조",
+          "제28조",
+          "제58조"
+        ],
+        "gold": [],
+        "source_ok": null
+      },
+      {
+        "id": "d22",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "업무 목적으로 사용하실 수 있지만, 1회 50만 원을 넘는 결제이므로 사전에 부서장 승인을 받으셔야 합니다. 사용 후 3영업일 이내에 사용 내역과 목적도 입력하셔야 합니다. (제46조)",
+          "category": "보안",
+          "found_in_rules": true,
+          "sources": [
+            "제46조"
+          ]
+        },
+        "seconds": 1.7337535000406206,
+        "input_tokens": 1140,
+        "output_tokens": 94,
+        "retrieved": [
+          "제46조",
+          "제60조",
+          "제40조",
+          "제66조"
+        ],
+        "gold": [
+          "제46조"
+        ],
+        "source_ok": true
+      }
+    ]
+  ]
+}

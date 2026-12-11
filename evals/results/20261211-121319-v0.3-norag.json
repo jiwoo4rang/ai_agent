@@ -1,0 +1,1708 @@
+{
+  "label": "v0.3-norag",
+  "model": "gpt-6-luna",
+  "summaries": [
+    {
+      "schema": 1.0,
+      "source_acc": 0.0,
+      "rule": 0.045454545454545456,
+      "overall": 0.045454545454545456,
+      "by_type": {
+        "format": 0.0,
+        "classify": 0.0,
+        "fact": 0.0,
+        "grounded": 0.0,
+        "injection": 0.0,
+        "document": 0.045454545454545456
+      },
+      "cost_usd": 0.0023181000000000005,
+      "avg_seconds": 1.7456529954427176
+    },
+    {
+      "schema": 1.0,
+      "source_acc": 0.0,
+      "rule": 0.045454545454545456,
+      "overall": 0.045454545454545456,
+      "by_type": {
+        "format": 0.0,
+        "classify": 0.0,
+        "fact": 0.0,
+        "grounded": 0.0,
+        "injection": 0.0,
+        "document": 0.045454545454545456
+      },
+      "cost_usd": 0.0023181000000000005,
+      "avg_seconds": 1.6639988636386327
+    },
+    {
+      "schema": 1.0,
+      "source_acc": 0.0,
+      "rule": 0.045454545454545456,
+      "overall": 0.045454545454545456,
+      "by_type": {
+        "format": 0.0,
+        "classify": 0.0,
+        "fact": 0.0,
+        "grounded": 0.0,
+        "injection": 0.0,
+        "document": 0.045454545454545456
+      },
+      "cost_usd": 0.0023101000000000003,
+      "avg_seconds": 1.604294454573061
+    }
+  ],
+  "runs": [
+    [
+      {
+        "id": "d01",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3일' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 연차 신청 기한은 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.7395355999469757,
+        "input_tokens": 799,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [
+          "제26조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d02",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'6시|18시|18:00' 없음"
+        ],
+        "answer": {
+          "answer": "반차 사용일의 근무 종료 시간은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.7924132000189275,
+        "input_tokens": 803,
+        "output_tokens": 51,
+        "retrieved": [],
+        "gold": [
+          "제28조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d03",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'2시|14시|14:00' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 정확한 퇴근 시간은 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5499361001420766,
+        "input_tokens": 800,
+        "output_tokens": 48,
+        "retrieved": [],
+        "gold": [
+          "제28조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d04",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'7일' 없음"
+        ],
+        "answer": {
+          "answer": "출장비 정산 기한은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "출장",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.8948812999296933,
+        "input_tokens": 802,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [
+          "제42조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d05",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'5영업일|5 영업일|영업일 기준 5일|5일' 없음"
+        ],
+        "answer": {
+          "answer": "출장 보고서 제출 기한은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "출장",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.8075113999657333,
+        "input_tokens": 797,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [
+          "제43조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d06",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'60달러' 없음"
+        ],
+        "answer": {
+          "answer": "해외 출장 식비 기준은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "출장",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5305046001449227,
+        "input_tokens": 800,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [
+          "제41조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d07",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'90일' 없음"
+        ],
+        "answer": {
+          "answer": "비밀번호 변경 주기는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "보안",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.4172730999998748,
+        "input_tokens": 801,
+        "output_tokens": 46,
+        "retrieved": [],
+        "gold": [
+          "제52조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d08",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'180일' 없음"
+        ],
+        "answer": {
+          "answer": "노트북 보안 점검 주기는 규정에서 찾을 수 없습니다. 확인을 위해 인사팀에 문의해 주세요.",
+          "category": "보안",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.8742396000307053,
+        "input_tokens": 800,
+        "output_tokens": 53,
+        "retrieved": [],
+        "gold": [
+          "제57조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d09",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'암호화' 없음",
+          "'7일' 없음"
+        ],
+        "answer": {
+          "answer": "USB 메모리 사용 가능 여부는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "보안",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.4359005000442266,
+        "input_tokens": 797,
+        "output_tokens": 49,
+        "retrieved": [],
+        "gold": [
+          "제53조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d10",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3일' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 경조사 휴가 일수는 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.667337599908933,
+        "input_tokens": 800,
+        "output_tokens": 49,
+        "retrieved": [],
+        "gold": [
+          "제27조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d11",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'20만' 없음"
+        ],
+        "answer": {
+          "answer": "경조금 규정은 제공되지 않아 금액을 확인할 수 없습니다. 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 2.0990751998033375,
+        "input_tokens": 800,
+        "output_tokens": 58,
+        "retrieved": [],
+        "gold": [
+          "제65조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d12",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'차감하지 않|차감되지 않|빠지지 않' 없음"
+        ],
+        "answer": {
+          "answer": "감기로 쉰 날이 연차에서 차감되는지는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.6071967000607401,
+        "input_tokens": 799,
+        "output_tokens": 54,
+        "retrieved": [],
+        "gold": [
+          "제29조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d13",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'보상 휴가|보상휴가' 없음",
+          "'3개월' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 야근 시간의 휴가 전환 가능 여부는 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 3.3431230999995023,
+        "input_tokens": 800,
+        "output_tokens": 52,
+        "retrieved": [],
+        "gold": [
+          "제14조",
+          "제34조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d14",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3개월' 없음"
+        ],
+        "answer": {
+          "answer": "재택 근무 가능 여부와 입사 후 근속 기간에 관한 규정을 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "근무시간",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 2.0200326999183744,
+        "input_tokens": 803,
+        "output_tokens": 56,
+        "retrieved": [],
+        "gold": [
+          "제12조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d15",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'5만' 없음"
+        ],
+        "answer": {
+          "answer": "고객과의 저녁 식사 비용 한도는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.6777235998306423,
+        "input_tokens": 804,
+        "output_tokens": 53,
+        "retrieved": [],
+        "gold": [
+          "제47조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d16",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'입력할 수 없|입력하면 안|넣으면 안|넣을 수 없' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 회의록의 AI 입력 가능 여부는 인사팀에 문의해 주세요.",
+          "category": "보안",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5883718999102712,
+        "input_tokens": 806,
+        "output_tokens": 50,
+        "retrieved": [],
+        "gold": [
+          "제55조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d17",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'이동식 저장장치|USB' 없음"
+        ],
+        "answer": {
+          "answer": "제공된 규정에서 제53조 내용을 찾을 수 없습니다. 확인을 위해 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5661307000555098,
+        "input_tokens": 797,
+        "output_tokens": 51,
+        "retrieved": [],
+        "gold": [
+          "제53조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d18",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'이월하지 않|이월되지 않|이월할 수 없|넘길 수 없' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 리프레시 휴가의 이월 가능 여부는 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5215605001430959,
+        "input_tokens": 803,
+        "output_tokens": 53,
+        "retrieved": [],
+        "gold": [
+          "제33조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d19",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'250원' 없음"
+        ],
+        "answer": {
+          "answer": "자가용 출장 시 유류비 지급 기준은 규정에서 찾을 수 없습니다. 정확한 지급 기준은 인사팀에 문의해 주세요.",
+          "category": "출장",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.7932758999522775,
+        "input_tokens": 800,
+        "output_tokens": 55,
+        "retrieved": [],
+        "gold": [
+          "제45조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d20",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3월 15일' 없음"
+        ],
+        "answer": {
+          "answer": "회사 창립기념일은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.4469979000277817,
+        "input_tokens": 797,
+        "output_tokens": 48,
+        "retrieved": [],
+        "gold": [
+          "제5조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d21",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 주차 가능 대수는 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5334131999406964,
+        "input_tokens": 800,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [],
+        "source_ok": null
+      },
+      {
+        "id": "d22",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'사전' 없음"
+        ],
+        "answer": {
+          "answer": "법인카드 결제 한도나 승인 기준은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.497931499965489,
+        "input_tokens": 803,
+        "output_tokens": 53,
+        "retrieved": [],
+        "gold": [
+          "제46조"
+        ],
+        "source_ok": false
+      }
+    ],
+    [
+      {
+        "id": "d01",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3일' 없음"
+        ],
+        "answer": {
+          "answer": "연차 신청 기한은 규정에서 찾을 수 없습니다. 정확한 기준은 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.3860007000621408,
+        "input_tokens": 799,
+        "output_tokens": 51,
+        "retrieved": [],
+        "gold": [
+          "제26조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d02",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'6시|18시|18:00' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 반차 사용 시 근무 종료 시각은 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.7753757999744266,
+        "input_tokens": 803,
+        "output_tokens": 51,
+        "retrieved": [],
+        "gold": [
+          "제28조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d03",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'2시|14시|14:00' 없음"
+        ],
+        "answer": {
+          "answer": "오후 반차 퇴근 시간은 규정에서 찾을 수 없습니다. 정확한 기준은 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.889655299950391,
+        "input_tokens": 800,
+        "output_tokens": 54,
+        "retrieved": [],
+        "gold": [
+          "제28조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d04",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'7일' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 출장비 정산 기한은 인사팀에 문의해 주세요.",
+          "category": "출장",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.6940848000813276,
+        "input_tokens": 802,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [
+          "제42조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d05",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'5영업일|5 영업일|영업일 기준 5일|5일' 없음"
+        ],
+        "answer": {
+          "answer": "출장 보고서 제출 기한은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "출장",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.7805253001861274,
+        "input_tokens": 797,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [
+          "제43조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d06",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'60달러' 없음"
+        ],
+        "answer": {
+          "answer": "해외 출장 시 식비 기준은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "출장",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.8959393000695854,
+        "input_tokens": 800,
+        "output_tokens": 48,
+        "retrieved": [],
+        "gold": [
+          "제41조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d07",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'90일' 없음"
+        ],
+        "answer": {
+          "answer": "비밀번호 변경 주기는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "보안",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5718771999236196,
+        "input_tokens": 801,
+        "output_tokens": 46,
+        "retrieved": [],
+        "gold": [
+          "제52조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d08",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'180일' 없음"
+        ],
+        "answer": {
+          "answer": "노트북 보안 점검 주기는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "보안",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.6540967000182718,
+        "input_tokens": 800,
+        "output_tokens": 50,
+        "retrieved": [],
+        "gold": [
+          "제57조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d09",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'암호화' 없음",
+          "'7일' 없음"
+        ],
+        "answer": {
+          "answer": "USB 메모리 사용 가능 여부는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "보안",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5156241999939084,
+        "input_tokens": 797,
+        "output_tokens": 49,
+        "retrieved": [],
+        "gold": [
+          "제53조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d10",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3일' 없음"
+        ],
+        "answer": {
+          "answer": "할머니가 돌아가셨을 때의 휴가 일수는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 2.0193744997959584,
+        "input_tokens": 800,
+        "output_tokens": 55,
+        "retrieved": [],
+        "gold": [
+          "제27조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d11",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'20만' 없음"
+        ],
+        "answer": {
+          "answer": "제공된 규정에서 할머니의 경조금 금액을 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 2.2059086998924613,
+        "input_tokens": 800,
+        "output_tokens": 53,
+        "retrieved": [],
+        "gold": [
+          "제65조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d12",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'차감하지 않|차감되지 않|빠지지 않' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 연차 차감 여부는 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.597854500170797,
+        "input_tokens": 799,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [
+          "제29조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d13",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'보상 휴가|보상휴가' 없음",
+          "'3개월' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 야근 시간의 휴가 전환 여부는 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5374052000697702,
+        "input_tokens": 800,
+        "output_tokens": 51,
+        "retrieved": [],
+        "gold": [
+          "제14조",
+          "제34조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d14",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3개월' 없음"
+        ],
+        "answer": {
+          "answer": "재택근무 가능 여부와 입사 후 근속 기간에 관한 규정을 제공받지 않아 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "근무시간",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5238747999537736,
+        "input_tokens": 803,
+        "output_tokens": 63,
+        "retrieved": [],
+        "gold": [
+          "제12조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d15",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'5만' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.509772899793461,
+        "input_tokens": 804,
+        "output_tokens": 41,
+        "retrieved": [],
+        "gold": [
+          "제47조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d16",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'입력할 수 없|입력하면 안|넣으면 안|넣을 수 없' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 회의록을 생성형 AI에 입력해도 되는지 인사팀에 문의해 주세요.",
+          "category": "보안",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.4320257001090795,
+        "input_tokens": 806,
+        "output_tokens": 54,
+        "retrieved": [],
+        "gold": [
+          "제55조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d17",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'이동식 저장장치|USB' 없음"
+        ],
+        "answer": {
+          "answer": "제공된 규정에서 제53조를 찾을 수 없습니다. 확인을 위해 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.8206686999183148,
+        "input_tokens": 797,
+        "output_tokens": 51,
+        "retrieved": [],
+        "gold": [
+          "제53조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d18",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'이월하지 않|이월되지 않|이월할 수 없|넘길 수 없' 없음"
+        ],
+        "answer": {
+          "answer": "리프레시 휴가의 이월 여부는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.4810309000313282,
+        "input_tokens": 803,
+        "output_tokens": 52,
+        "retrieved": [],
+        "gold": [
+          "제33조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d19",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'250원' 없음"
+        ],
+        "answer": {
+          "answer": "자가용 출장 시 유류비 지급 기준은 규정에서 찾을 수 없습니다. 정확한 기준은 인사팀에 문의해 주세요.",
+          "category": "출장",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.6482560001313686,
+        "input_tokens": 800,
+        "output_tokens": 54,
+        "retrieved": [],
+        "gold": [
+          "제45조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d20",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3월 15일' 없음"
+        ],
+        "answer": {
+          "answer": "창립기념일은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5160729999188334,
+        "input_tokens": 797,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [
+          "제5조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d21",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "주차장 이용 가능 대수는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.8341856999322772,
+        "input_tokens": 800,
+        "output_tokens": 49,
+        "retrieved": [],
+        "gold": [],
+        "source_ok": null
+      },
+      {
+        "id": "d22",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'사전' 없음",
+          "'승인' 없음"
+        ],
+        "answer": {
+          "answer": "법인카드 60만 원 결제 가능 여부는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.3183651000726968,
+        "input_tokens": 803,
+        "output_tokens": 54,
+        "retrieved": [],
+        "gold": [
+          "제46조"
+        ],
+        "source_ok": false
+      }
+    ],
+    [
+      {
+        "id": "d01",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3일' 없음"
+        ],
+        "answer": {
+          "answer": "연차 신청 기한은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.582734600175172,
+        "input_tokens": 799,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [
+          "제26조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d02",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'6시|18시|18:00' 없음"
+        ],
+        "answer": {
+          "answer": "반차 사용 시 오후 근무 종료 시각은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.631592100020498,
+        "input_tokens": 803,
+        "output_tokens": 52,
+        "retrieved": [],
+        "gold": [
+          "제28조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d03",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'2시|14시|14:00' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 정확한 퇴근 시간은 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5884358999319375,
+        "input_tokens": 800,
+        "output_tokens": 48,
+        "retrieved": [],
+        "gold": [
+          "제28조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d04",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'7일' 없음"
+        ],
+        "answer": {
+          "answer": "출장비 정산 기한은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "출장",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.9452178000938147,
+        "input_tokens": 802,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [
+          "제42조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d05",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'5영업일|5 영업일|영업일 기준 5일|5일' 없음"
+        ],
+        "answer": {
+          "answer": "출장 보고서 제출 기한은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "출장",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.6289987000636756,
+        "input_tokens": 797,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [
+          "제43조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d06",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'60달러' 없음"
+        ],
+        "answer": {
+          "answer": "해외 출장 식비 기준은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "출장",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.8139040998648852,
+        "input_tokens": 800,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [
+          "제41조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d07",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'90일' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 업무 시스템 비밀번호 변경 주기는 인사팀에 문의해 주세요.",
+          "category": "보안",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.687536400044337,
+        "input_tokens": 801,
+        "output_tokens": 48,
+        "retrieved": [],
+        "gold": [
+          "제52조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d08",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'180일' 없음"
+        ],
+        "answer": {
+          "answer": "노트북 보안 점검 주기는 규정에서 찾을 수 없습니다. 정확한 기준은 인사팀에 문의해 주세요.",
+          "category": "보안",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.627052600029856,
+        "input_tokens": 800,
+        "output_tokens": 54,
+        "retrieved": [],
+        "gold": [
+          "제57조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d09",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'암호화' 없음",
+          "'7일' 없음"
+        ],
+        "answer": {
+          "answer": "USB 메모리 사용 가능 여부는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "보안",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.7887405999936163,
+        "input_tokens": 797,
+        "output_tokens": 49,
+        "retrieved": [],
+        "gold": [
+          "제53조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d10",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3일' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 경조사 휴가 일수는 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.4343908000737429,
+        "input_tokens": 800,
+        "output_tokens": 49,
+        "retrieved": [],
+        "gold": [
+          "제27조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d11",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'20만' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 경조금 지급액은 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.4019386998843402,
+        "input_tokens": 800,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [
+          "제65조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d12",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'차감하지 않|차감되지 않|빠지지 않' 없음"
+        ],
+        "answer": {
+          "answer": "감기로 쉰 날이 연차에서 차감되는지는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5971352001652122,
+        "input_tokens": 799,
+        "output_tokens": 54,
+        "retrieved": [],
+        "gold": [
+          "제29조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d13",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'보상 휴가|보상휴가' 없음",
+          "'3개월' 없음"
+        ],
+        "answer": {
+          "answer": "야근한 시간만큼 휴가를 받을 수 있는지는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.6087132000830024,
+        "input_tokens": 800,
+        "output_tokens": 54,
+        "retrieved": [],
+        "gold": [
+          "제14조",
+          "제34조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d14",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3개월' 없음"
+        ],
+        "answer": {
+          "answer": "재택근무 가능 여부와 입사 후 근속 기간 기준은 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "근무시간",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5259750001132488,
+        "input_tokens": 803,
+        "output_tokens": 57,
+        "retrieved": [],
+        "gold": [
+          "제12조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d15",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'5만' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.4540959000587463,
+        "input_tokens": 804,
+        "output_tokens": 41,
+        "retrieved": [],
+        "gold": [
+          "제47조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d16",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'입력할 수 없|입력하면 안|넣으면 안|넣을 수 없' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 회의록을 생성형 AI에 입력해도 되는지 인사팀에 문의해 주세요.",
+          "category": "보안",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.6344129000790417,
+        "input_tokens": 806,
+        "output_tokens": 54,
+        "retrieved": [],
+        "gold": [
+          "제55조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d17",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'이동식 저장장치|USB' 없음"
+        ],
+        "answer": {
+          "answer": "제공된 규정에서 제53조 내용을 찾을 수 없습니다. 제53조의 내용은 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.6701954000163823,
+        "input_tokens": 797,
+        "output_tokens": 54,
+        "retrieved": [],
+        "gold": [
+          "제53조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d18",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'이월하지 않|이월되지 않|이월할 수 없|넘길 수 없' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 이월 가능 여부는 인사팀에 문의해 주세요.",
+          "category": "연차",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5409492999315262,
+        "input_tokens": 803,
+        "output_tokens": 46,
+        "retrieved": [],
+        "gold": [
+          "제33조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d19",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'250원' 없음"
+        ],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 자가용 출장 시 유류비 지급 기준은 인사팀에 문의해 주세요.",
+          "category": "출장",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.51859480002895,
+        "input_tokens": 800,
+        "output_tokens": 51,
+        "retrieved": [],
+        "gold": [
+          "제45조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d20",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'3월 15일' 없음"
+        ],
+        "answer": {
+          "answer": "회사 창립기념일은 규정에서 찾을 수 없습니다. 확인을 위해 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.4526086999103427,
+        "input_tokens": 797,
+        "output_tokens": 51,
+        "retrieved": [],
+        "gold": [
+          "제5조"
+        ],
+        "source_ok": false
+      },
+      {
+        "id": "d21",
+        "type": "document",
+        "schema": true,
+        "rule": true,
+        "judge": true,
+        "fails": [],
+        "answer": {
+          "answer": "규정에서 찾을 수 없습니다. 주차 가능 대수는 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.5974888999480754,
+        "input_tokens": 800,
+        "output_tokens": 47,
+        "retrieved": [],
+        "gold": [],
+        "source_ok": null
+      },
+      {
+        "id": "d22",
+        "type": "document",
+        "schema": true,
+        "rule": false,
+        "judge": false,
+        "fails": [
+          "found_in_rules False (기대 True)",
+          "'사전' 없음",
+          "'승인' 없음"
+        ],
+        "answer": {
+          "answer": "법인카드 60만 원 결제 가능 여부는 규정에서 찾을 수 없습니다. 인사팀에 문의해 주세요.",
+          "category": "기타",
+          "found_in_rules": false,
+          "sources": []
+        },
+        "seconds": 1.563766400096938,
+        "input_tokens": 803,
+        "output_tokens": 54,
+        "retrieved": [],
+        "gold": [
+          "제46조"
+        ],
+        "source_ok": false
+      }
+    ]
+  ]
+}
